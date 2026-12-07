@@ -82,7 +82,7 @@ jobs:
           # docker buildx imagetools inspect postgres:18, ligne Digest.
           IMAGE: postgres:18@sha256:e3d24f6906d0760bf4da0dae872415391ededefad23fd471c47dc53b0ddf3c42 # aligner sur la version de la base de prod du projet
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           # Aligné sur .nvmrc, engines.node (package.json), la majeure de
           # @types/node et l'image de .devcontainer/devcontainer.json : les
